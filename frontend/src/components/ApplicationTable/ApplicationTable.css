@@ -1,0 +1,116 @@
+.applications {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.applications__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.applications__head {
+  background: #f9fafb;
+}
+
+.applications__row--head {
+  text-align: left;
+}
+
+.applications__cell {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+.applications__cell--comment {
+  max-width: 220px;
+  word-break: break-word;
+}
+
+.applications__cell--actions {
+  min-width: 180px;
+}
+
+.applications__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.applications__action {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  cursor: pointer;
+}
+
+.applications__action--edit:hover {
+  background: #f3f4f6;
+}
+
+.applications__status-select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+}
+
+.applications__empty {
+  padding: 32px;
+  text-align: center;
+  background: #fff;
+  border-radius: 16px;
+  color: #6b7280;
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status--new {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status--processing {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.status--meeting {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.status--contract {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status--rejected {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status--default {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+@media (max-width: 900px) {
+  .applications {
+    overflow-x: auto;
+  }
+
+  .applications__table {
+    min-width: 900px;
+  }
+}

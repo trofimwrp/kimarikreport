@@ -1,0 +1,108 @@
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 1000;
+}
+
+.modal__dialog {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.modal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.modal__title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.modal__close {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background: #f3f4f6;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.app-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.app-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.app-form__label {
+  font-size: 14px;
+  color: #374151;
+}
+
+.app-form__input,
+.app-form__textarea {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+}
+
+.app-form__input:focus,
+.app-form__textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.app-form__error {
+  margin: 0;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.app-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.app-form__button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.app-form__button--secondary {
+  border: 1px solid #d1d5db;
+  background: #fff;
+}
+
+.app-form__button--primary {
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+}
+
+.app-form__button--primary:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}

@@ -1,0 +1,85 @@
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.dashboard__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.dashboard__title {
+  margin: 0;
+  font-size: 32px;
+}
+
+.dashboard__user {
+  margin: 6px 0 0;
+  color: #6b7280;
+}
+
+.dashboard__logout {
+  padding: 10px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.dashboard__logout:hover {
+  background: #f9fafb;
+}
+
+.dashboard__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.dashboard__search {
+  display: flex;
+  flex: 1;
+  min-width: 280px;
+  gap: 8px;
+}
+
+.dashboard__search-input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+}
+
+.dashboard__search-button,
+.dashboard__add-button {
+  padding: 12px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.dashboard__search-button {
+  border: 1px solid #d1d5db;
+  background: #fff;
+}
+
+.dashboard__add-button {
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+}
+
+.dashboard__add-button:hover {
+  background: #1d4ed8;
+}
+
+.dashboard__error {
+  color: #dc2626;
+  margin: 0 0 16px;
+}

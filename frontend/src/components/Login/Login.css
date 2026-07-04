@@ -1,0 +1,82 @@
+.login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login__card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.login__title {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.login__subtitle {
+  margin: 0 0 24px;
+  color: #6b7280;
+}
+
+.login__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login__label {
+  font-size: 14px;
+  color: #374151;
+}
+
+.login__input {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.login__input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.login__error {
+  margin: 0;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.login__button {
+  margin-top: 8px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.login__button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.login__button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
